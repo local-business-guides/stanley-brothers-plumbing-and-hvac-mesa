@@ -24,6 +24,9 @@
 - [Plumber in Mesa for Home Plumbing Help](https://local-business-guides.github.io/stanley-brothers-plumbing-and-hvac-mesa/plumber-in-mesa/): Need a plumber in Mesa? Get help sorting the issue, know what to ask, and plan your next step with Stanley Brothers Plumbing & HVAC in Mesa. Call today.
 - [Best plumber: A Mesa Homeowner’s Hiring Checklist](https://local-business-guides.github.io/stanley-brothers-plumbing-and-hvac-mesa/best-plumber/): Looking for the best plumber in Mesa? Use a practical checklist, ask clear questions, and call Stanley Brothers Plumbing & HVAC to discuss your home.
 
+## Newsroom
+- [Mesa Readers Can Find Plumbing Information in a New Stanley Brothers Guide](https://local-business-guides.github.io/stanley-brothers-plumbing-and-hvac-mesa/news/2026-12-02-mesa-readers-can-find-plumbing-information-in-a/): Stanley Brothers Plumbing & HVAC released a guide about finding and working with a plumber in Mesa, plus video and audio versions. (2026-12-02)
+
 ## Pages
 - [Plumber in Mesa, Arizona](https://local-business-guides.github.io/stanley-brothers-plumbing-and-hvac-mesa/): Get practical plumbing and HVAC help from a local Mesa business based on East Main Street. Call +1520-590-4333.
 - [About Stanley Brothers Plumbing & HVAC](https://local-business-guides.github.io/stanley-brothers-plumbing-and-hvac-mesa/about/): About Stanley Brothers Plumbing & HVAC, Mesa.
@@ -31,4 +34,5 @@
 
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/stanley-brothers-plumbing-and-hvac-mesa/sitemap.xml)
+- [News RSS feed](https://local-business-guides.github.io/stanley-brothers-plumbing-and-hvac-mesa/news/rss.xml)
 - [Main resource site](https://stanley-brothers-mesa-plumbing.localbusinesses1.chatgpt.site)

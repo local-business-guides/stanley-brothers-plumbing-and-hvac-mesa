@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://local-business-guides.github.io/stanley-brothers-plumbing-and-hvac-mesa/sitemap.xml
+Sitemap: https://local-business-guides.github.io/stanley-brothers-plumbing-and-hvac-mesa/news-sitemap.xml
