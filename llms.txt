@@ -25,6 +25,7 @@
 - [Best plumber: A Mesa Homeowner’s Hiring Checklist](https://local-business-guides.github.io/stanley-brothers-plumbing-and-hvac-mesa/best-plumber/): Looking for the best plumber in Mesa? Use a practical checklist, ask clear questions, and call Stanley Brothers Plumbing & HVAC to discuss your home.
 
 ## Newsroom
+- [A New Stanley Brothers Resource Helps Mesa Readers Prepare for a Plumber Search](https://local-business-guides.github.io/stanley-brothers-plumbing-and-hvac-mesa/news/2026-12-03-a-new-stanley-brothers-resource-helps-mesa-readers/): Stanley Brothers Plumbing & HVAC has released a guide on searching for a nearby plumber, with a YouTube video, podcast episode and SoundCloud audio version. (2026-12-03)
 - [Mesa Readers Can Find Plumbing Information in a New Stanley Brothers Guide](https://local-business-guides.github.io/stanley-brothers-plumbing-and-hvac-mesa/news/2026-12-02-mesa-readers-can-find-plumbing-information-in-a/): Stanley Brothers Plumbing & HVAC released a guide about finding and working with a plumber in Mesa, plus video and audio versions. (2026-12-02)
 
 ## Pages
@@ -35,4 +36,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/stanley-brothers-plumbing-and-hvac-mesa/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/stanley-brothers-plumbing-and-hvac-mesa/news/rss.xml)
-- [Main resource site](https://stanley-brothers-mesa-plumbing.localbusinesses1.chatgpt.site)
+- [Main resource site](https://stanley-brothers-mesa-plumbing.localbusinesses1.chatgpt.site/news/2026-12-02-mesa-residents-get-new-plumbing-guide-video-and-podcast-from/)
